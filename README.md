@@ -37,6 +37,8 @@ This project demonstrates a practical approach to scraping protected websites:
 - Brand
 - Product link
 
+![SCREENSHOT](api_json.png)
+
 
 ---
 
@@ -54,4 +56,5 @@ wb-hybrid-api-parser/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
+
 
