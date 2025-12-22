@@ -9,6 +9,8 @@ This project demonstrates a practical approach to scraping protected websites:
 
 ---
 
+(Data in Russian language)
+
 ## Tech Stack
 - Python 3.10+
 - Selenium
@@ -52,3 +54,4 @@ wb-hybrid-api-parser/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
+
